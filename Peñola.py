@@ -24,4 +24,3 @@ class Watchlist:
 
     def count(self):
         return len(self.movies)
-t
