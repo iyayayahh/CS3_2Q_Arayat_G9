@@ -15,18 +15,19 @@ def main():
 
     choice = input("Choose an option (1-6): ").strip()
 
-    if choice == "1": 
-      name = input ("Movie Title: ").strip()
-      try: 
-        year_of_release = int(input("Year of Release: ").strip()
-        phase = int(input("Phase (number): ").strip()
-        saga = int(input("Saga (0 = Non-MCU, 1 = Infinity Saga, 2 = Multiverse Saga): ").strip()
-      except Value Error: 
-        print ("Year, phase, and saga must be whole numbers. Please try again.")
+    if choice == "1":
+            name = input("Movie Title: ").strip()
+            try:
+                year_of_release = int(input("Year of Release: ").strip())
+                phase = int(input("Phase (number): ").strip())
+                saga = int(input("Saga (0 = Non-MCU, 1 = Infinity Saga, 2 = Multiverse Saga): ").strip())
+            except ValueError:
+                print("Year, phase, and saga must be whole numbers. Please try again.")
+                continue
 
-      relevance = input("Key Event/s: ").strip()
-      movie = Movie (name, year_of_release, phase, saga, relevance)
-      watchlist.add(movie)
+            relevance = input("Key Event/s: ").strip()
+            movie = Movie(name, year_of_release, phase, saga, relevance)
+            watchlist.add(movie)
 
     elif choice == "2":
       title = input ("Enter movie to search: ").strip()
@@ -66,3 +67,4 @@ def main():
 if __name__ == "__main__":
   main()
       
+
