@@ -20,6 +20,3 @@ Phase {self.phase} - {sagaNames[self.saga]}
 Relevancy: {self.relevance}
 Watchtime: {self.watchtime} minutes; Watched: {self.watched}
         """
-
-test = Movie("Iron Man", 2008, 1, 1, 126, "Introduction of the MCU. Introduces Iron Man, a legend of the universe.")
-print(test)
